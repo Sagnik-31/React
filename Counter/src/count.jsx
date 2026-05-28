@@ -14,15 +14,15 @@ function Count(){
     const [count , setCount] = useState(0)
 
     const increment = () => {
-        setCount(count+1)
+        setCount(c => c +1) // updater function, updating prev state not current state
 
     }
     const decrement = () => {
-        setCount(count - 1)
+        setCount(c => c - 1)
 
     }
     const reset = () => {
-        setCount(0)
+        setCount(c => c = 0)
     }
 
     return(
